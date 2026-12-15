@@ -1,25 +1,17 @@
 # One Shirt, Many Meanings
 
-## A Short Guide to Persuasion, Branding, and Design
+Would you rather see a train ticket, a ruler or a crossed-out dress code beside a white T-shirt? Each detail suggests a different reason to buy the same thing. This short guide shows how to build that story and check whether it holds up.
 
-How can the same plain white T-shirt suggest adventure, confidence, rebellion, or belonging? This first-year college guide explores how persuasion, brand archetypes, and visual language shape an offer's meaning. The final chapter connects those ideas to directing and reviewing AI-assisted work.
+## Read in order
 
-The recurring T-shirt campaigns are hypothetical teaching examples. Historical references and theoretical frameworks are identified in the chapters; a convincing presentation never substitutes for evidence about a product.
+1. [Persuasion and human decision-making](01-persuasion.md) — What makes a choice feel worth making?
+2. [Brand archetypes](02-archetypes.md) — Who does the shopper imagine becoming?
+3. [Visual design](03-design-language.md) — How do grids, type and images steer attention?
+4. [One shirt, four invitations](04-white-tshirt-case-study.md) — How far can a campaign change while the product stays the same?
+5. [Directing the work, checking the result](05-synthesis.md) — How do you review AI-assisted work?
 
-## Read the Chapters in Order
+## Try it with a classmate
 
-1. [Persuasion and Human Decision-Making](01-persuasion.md) — Attention, trust, influence principles, and the boundary between persuasion and manipulation.
-2. [Brand Archetypes and Meaning](02-archetypes.md) — Recognizable narrative patterns, audience identity, and the importance of cultural context.
-3. [Visual Design Carries Ideas](03-design-language.md) — Modernism, Bauhaus, Swiss typography, postmodern responses, and reading design critically.
-4. [One White T-Shirt, Four Different Invitations](04-white-tshirt-case-study.md) — Four campaign concepts combining audience, meaning, persuasion, and visual choices.
-5. [Directing the Work, Checking the Result](05-synthesis.md) — Specifications, AI-assisted work, automated checks, human judgment, and version control.
+Read the first three chapters, then each pick a campaign in Chapter 4. Hide its headline and describe the audience using only the visual clues. Compare answers. Use Chapter 5 to rewrite one line and explain what you changed.
 
-## How to Use This Guide
-
-Read Chapters 1–3 as complementary lenses, then use Chapter 4 to compare them in action. Keep asking what changed in the presentation and what stayed true about the shirt. Try the short exercises with a classmate and compare interpretations rather than searching for one correct archetype.
-
-Use Chapter 3's museum-research instructions to find authentic collection records. Verify sources and distinguish documented facts from your own visual interpretation. Preview the Mermaid diagrams in a Markdown viewer that supports Mermaid.
-
-Finish with Chapter 5 and its Questions for Next Week. Review the guide as an editor: revise an example, challenge an unsupported assumption, and be ready to explain what you changed and learned. For each practical issue, keep its work on a separate branch and inspect the result before accepting it.
-
-This guide was built through the five practical issues. Future additions should likewise begin with a bounded task and a reviewable output. You remain responsible for the meaning and accuracy of the work you submit.
+The campaigns are fictional. View the chapters on GitHub to see the diagrams.
